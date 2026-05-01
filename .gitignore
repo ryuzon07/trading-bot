@@ -1,0 +1,42 @@
+# secrets and env vars
+.env
+.env.*
+*.env
+
+# logs
+logs/
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# virtual envs
+venv/
+.venv/
+env/
+.env/
+
+# IDE config
+.vscode/
+.idea/
+*.sublime-project
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# build stuff
+dist/
+build/
+*.egg-info/
+
+# tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# jupyter
+.ipynb_checkpoints/
